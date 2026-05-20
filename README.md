@@ -1,2 +1,3 @@
 # JayBuendia
-This is my 3D point cloud segmentation project.
+ChangZhou University -> NanJing University of Information Science & Technology (University of Reading).
+Currently, I am trying to intergrate llm to 3D Point Cloud Segmentation.
