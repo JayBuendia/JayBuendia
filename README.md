@@ -2,9 +2,11 @@
 
 # Renjie Shen
 
-**3D Vision · Point Cloud Understanding · Language-Guided Learning · LLM Agents**
+**3D Vision · Point Clouds · Language-Guided Learning · LLM Systems**
 
 Building robust learning systems for 3D perception and intelligent agents.
+
+<code>while (curious) { learn(); build(); verify(); }</code>
 
 </div>
 
@@ -19,6 +21,13 @@ I am a researcher working at the intersection of **3D vision** and **language-gu
 ## Featured Research
 
 <table>
+<tr>
+<td colspan="2" valign="top">
+<h3><a href="https://github.com/JayBuendia/LLMCore-CPP">LLMCore.cpp</a> <sup>NEW</sup></h3>
+<p>Runnable C++20 experiments that turn LLM systems questions into numerical checks: RoPE, KV cache, online softmax, attention layouts, speculative decoding, and tiled GEMM.</p>
+<p><code>C++20</code> <code>LLM Inference</code> <code>Systems</code> <code>From Scratch</code></p>
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/JayBuendia/Recover3D">Recover3D</a></h3>
@@ -51,6 +60,7 @@ I am a researcher working at the intersection of **3D vision** and **language-gu
 - **Learning with limited supervision:** few-shot, open-vocabulary, and distillation-based learning
 - **Language-guided perception:** connecting text priors with pretrained 3D representations
 - **Agent learning:** policy distillation and on-policy data collection for search agents
+- **LLM systems:** readable C++ experiments for inference algorithms and memory behavior
 
 ## Toolbox
 
