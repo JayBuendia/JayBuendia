@@ -1,30 +1,67 @@
+<div align="center">
+
 # Renjie Shen
+
+**3D Vision · Point Cloud Understanding · Language-Guided Learning · LLM Agents**
+
+Building robust learning systems for 3D perception and intelligent agents.
+
+</div>
+
+---
+
+## About
 
 I am a researcher working at the intersection of **3D vision** and **language-guided learning**, with a focus on point cloud understanding, few-shot generalization, and agent distillation.
 
-My current work explores how language priors, adaptive supervision, and on-policy data can improve model robustness under limited annotation and distribution shift.
+> **Current focus:** using language priors, adaptive supervision, and on-policy data to improve model robustness under limited annotation and distribution shift.
 
-## Research Interests
+## Featured Research
 
-- 3D point cloud segmentation and scene understanding
-- Few-shot and open-vocabulary learning
-- Language-guided 3D perception
-- LLM agents and policy distillation
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/JayBuendia/Recover3D">Recover3D</a></h3>
+<p>Recoverability-aware adaptation and gated distillation for few-shot outdoor point cloud segmentation.</p>
+<p><code>Few-shot Learning</code> <code>3D Segmentation</code> <code>Distillation</code></p>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/JayBuendia/LangPoint">LangPoint</a></h3>
+<p>Language priors and text prototypes for semantic segmentation with pretrained 3D backbones.</p>
+<p><code>Language Guidance</code> <code>Point Clouds</code> <code>CLIP</code></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/JayBuendia/SearchAgent-OPD">SearchAgent-OPD</a></h3>
+<p>On-policy relabeling for robust search-agent distillation under rollout distribution shift.</p>
+<p><code>LLM Agents</code> <code>On-policy Learning</code> <code>LoRA</code></p>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/JayBuendia/LG-Net">LG-Net</a></h3>
+<p>Local-global feature learning for large-scale indoor point cloud semantic segmentation.</p>
+<p><code>Indoor Scenes</code> <code>Local-Global Learning</code> <code>C++</code></p>
+</td>
+</tr>
+</table>
 
-## Selected Projects
+## Research Focus
 
-- **[Recover3D: Recoverability-Aware Few-Shot Point Cloud Segmentation](https://github.com/JayBuendia/Recover3D)**  
-  Recoverability-aware adaptation and gated distillation for few-shot outdoor point cloud segmentation.
+- **3D scene understanding:** semantic segmentation of indoor and outdoor point clouds
+- **Learning with limited supervision:** few-shot, open-vocabulary, and distillation-based learning
+- **Language-guided perception:** connecting text priors with pretrained 3D representations
+- **Agent learning:** policy distillation and on-policy data collection for search agents
 
-- **[SearchAgent-OPD: Search Agent Distillation with On-Policy Relabeling](https://github.com/JayBuendia/SearchAgent-OPD)**  
-  A controlled study of on-policy relabeling for robust search-agent distillation under rollout distribution shift.
+## Toolbox
 
-- **[LangPoint: Language-Guided Point Cloud Segmentation](https://github.com/JayBuendia/LangPoint)**  
-  Language priors and text prototypes for semantic segmentation with pretrained 3D backbones.
-
-- **[LG-Net](https://github.com/JayBuendia/LG-Net)**  
-  Local-global feature learning for large-scale indoor point cloud semantic segmentation.
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch">
+  <img src="https://img.shields.io/badge/CUDA-76B900?style=flat-square&logo=nvidia&logoColor=white" alt="CUDA">
+  <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++">
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git">
+</p>
 
 ## Background
 
-My academic background includes Changzhou University, Nanjing University of Information Science & Technology, and the University of Reading.
+My academic background includes **Changzhou University**, **Nanjing University of Information Science & Technology**, and the **University of Reading**.
