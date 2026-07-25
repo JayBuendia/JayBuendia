@@ -13,13 +13,13 @@ My current work explores how language priors, adaptive supervision, and on-polic
 
 ## Selected Projects
 
-- **[Recoverability-Aware Few-Shot Point Cloud Segmentation](https://github.com/JayBuendia/Few-shot-PointCloud-segmentation-for-outdoor-Scene)**  
+- **[Recoverability-Aware Few-Shot Point Cloud Segmentation](https://github.com/JayBuendia/recoverability-aware-point-cloud-segmentation)**  
   Recoverability-aware adaptation and gated distillation for few-shot outdoor point cloud segmentation.
 
-- **[Search Agent Distillation with On-Policy Relabeling](https://github.com/JayBuendia/Search-Agent-Distillation-with-On-Policy-Relabeling)**  
+- **[Search Agent Distillation with On-Policy Relabeling](https://github.com/JayBuendia/on-policy-search-agent-distillation)**  
   A controlled study of on-policy relabeling for robust search-agent distillation under rollout distribution shift.
 
-- **[Language-Guided Point Cloud Segmentation](https://github.com/JayBuendia/LLM-PointCloud-Segmentation_tem_task)**  
+- **[Language-Guided Point Cloud Segmentation](https://github.com/JayBuendia/language-guided-point-cloud-segmentation)**  
   Language priors and text prototypes for semantic segmentation with pretrained 3D backbones.
 
 - **[LG-Net](https://github.com/JayBuendia/LG-Net)**  
