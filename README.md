@@ -64,4 +64,4 @@ I am a researcher working at the intersection of **3D vision** and **language-gu
 
 ## Background
 
-My academic background includes **Changzhou University**, **Nanjing University of Information Science & Technology**, and the **University of Reading**.
+My academic background includes **Changzhou University** and the **University of Reading**.
